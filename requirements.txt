@@ -1,0 +1,26 @@
+# AI Study Assistant Requirements
+
+# Core Dependencies
+openai>=1.6.1
+python-dotenv>=1.0.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# Optional: For advanced PDF handling
+# pypdf>=3.17.0
+# pdfplumber>=0.10.0
+
+# Optional: For OCR (scanned PDFs)
+# pytesseract>=0.3.10
+# pdf2image>=1.16.3
+
+# Optional: For progress tracking
+# tqdm>=4.66.0
+
+# Optional: For better formatting
+# rich>=13.7.0
+# colorama>=0.4.6
+
+# For ISBN book finder
+requests>=2.31.0
